@@ -1,6 +1,6 @@
 # Tver Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 16 versions, from 2026-02-20 (latest in force: 2026-11-21) · <http://publication.pravo.gov.ru/documents/block/region69>
+Законы 2026 · 17 versions, from 2026-02-20 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region69>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -71,5 +71,9 @@
 | Закон № 68-ЗО | [68-zo.md](68-zo.md) | 1 | 2026-11-10 |
 | Закон № 69-ЗО | [69-zo.md](69-zo.md) | 1 | 2026-11-21 |
 | Закон № 7-ЗО | [7-zo.md](7-zo.md) | 1 | 2026-03-04 |
+| Закон № 70-ЗО | [70-zo.md](70-zo.md) | 1 | 2026-11-30 |
+| Закон № 71-ЗО | [71-zo.md](71-zo.md) | 1 | 2026-11-30 |
+| Закон № 72-ЗО | [72-zo.md](72-zo.md) | 1 | 2026-11-30 |
+| Закон № 73-ЗО | [73-zo.md](73-zo.md) | 1 | 2026-11-30 |
 | Закон № 8-ЗО | [8-zo.md](8-zo.md) | 1 | 2026-03-04 |
 | Закон № 9-ЗО | [9-zo.md](9-zo.md) | 1 | 2026-03-04 |
