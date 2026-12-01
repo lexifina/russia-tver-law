@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:18:54Z",
+ "generated": "2026-12-01T06:34:46Z",
  "latest": {
   "pravo-tver|russia/tver/acts": {
    "attempt": 1,
@@ -12,26 +12,35 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1185,
+    "checked": 1189,
     "current": 1185,
     "gone": 0,
     "held": 1185,
     "newest_in_repo": "2026-11-21",
-    "pending": 0,
+    "pending": 4,
     "repo": 1185,
-    "source_in_scope": 1185
+    "source_in_scope": 1189
    },
-   "check_id": "ru-pravo-tver-20261130T060357Z",
-   "commits": null,
+   "check_id": "ru-pravo-tver-20261201T061704Z",
+   "commits": {
+    "count": 2,
+    "from": "e5975f6c88bf31ceaa033b499cea5a08fed49b9f",
+    "to": "f20b9137b57cba4b3518b3372a08121e9d731732"
+   },
    "corpus": "russia/tver/acts",
    "error": null,
-   "finished": "2026-11-30T06:04:30Z",
+   "finished": "2026-12-01T06:17:51Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region69: 1185 law-type documents listed (every page read); 1185 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region69: 1189 law-type documents listed (every page read); 1185 held here; 4 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "6900202611300013",
+     "6900202611300014",
+     "6900202611300015",
+     "6900202611300016"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +48,31 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "6900202611300013",
+     "6900202611300014",
+     "6900202611300015",
+     "6900202611300016"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1185 law-type documents in block region69; newest published 2026-11-21",
+   "snapshot": "1189 law-type documents in block region69; newest published 2026-11-30",
    "source": "pravo-tver",
-   "started": "2026-11-30T06:03:57Z",
+   "started": "2026-12-01T06:17:04Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +81,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 272,
+    "versions_checked": 273,
     "versions_differ": 0
    }
   }
