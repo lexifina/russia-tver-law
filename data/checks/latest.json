@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:34:46Z",
+ "generated": "2026-12-02T06:18:45Z",
  "latest": {
   "pravo-tver|russia/tver/acts": {
    "attempt": 1,
@@ -13,34 +13,25 @@
    },
    "census": {
     "checked": 1189,
-    "current": 1185,
+    "current": 1189,
     "gone": 0,
-    "held": 1185,
-    "newest_in_repo": "2026-11-21",
-    "pending": 4,
-    "repo": 1185,
+    "held": 1189,
+    "newest_in_repo": "2026-11-30",
+    "pending": 0,
+    "repo": 1189,
     "source_in_scope": 1189
    },
-   "check_id": "ru-pravo-tver-20261201T061704Z",
-   "commits": {
-    "count": 2,
-    "from": "e5975f6c88bf31ceaa033b499cea5a08fed49b9f",
-    "to": "f20b9137b57cba4b3518b3372a08121e9d731732"
-   },
+   "check_id": "ru-pravo-tver-20261202T060446Z",
+   "commits": null,
    "corpus": "russia/tver/acts",
    "error": null,
-   "finished": "2026-12-01T06:17:51Z",
+   "finished": "2026-12-02T06:05:18Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region69: 1189 law-type documents listed (every page read); 1185 held here; 4 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region69: 1189 law-type documents listed (every page read); 1189 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "6900202611300013",
-     "6900202611300014",
-     "6900202611300015",
-     "6900202611300016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -48,31 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "6900202611300013",
-     "6900202611300014",
-     "6900202611300015",
-     "6900202611300016"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1189 law-type documents in block region69; newest published 2026-11-30",
    "source": "pravo-tver",
-   "started": "2026-12-01T06:17:04Z",
+   "started": "2026-12-02T06:04:46Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261201-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
