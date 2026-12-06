@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:36:56Z",
+ "generated": "2026-12-06T06:24:34Z",
  "latest": {
   "pravo-tver|russia/tver/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1190,
     "source_in_scope": 1190
    },
-   "check_id": "ru-pravo-tver-20261205T062312Z",
+   "check_id": "ru-pravo-tver-20261206T061114Z",
    "commits": null,
    "corpus": "russia/tver/acts",
    "error": null,
-   "finished": "2026-12-05T06:23:45Z",
+   "finished": "2026-12-06T06:11:45Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region69: 1190 law-type documents listed (every page read); 1190 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1190 law-type documents in block region69; newest published 2026-12-03",
    "source": "pravo-tver",
-   "started": "2026-12-05T06:23:12Z",
+   "started": "2026-12-06T06:11:14Z",
    "unexplained": 0,
    "update": {
     "parts": []
