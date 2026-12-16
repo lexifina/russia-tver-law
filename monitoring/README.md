@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tver Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 15:06 UTC, Tver Oblast: Official Internet Portal of Legal Information (region69): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 15:05 UTC, Tver Oblast: Official Internet Portal of Legal Information (region69): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:05](checks/2026-12.md#ru-pravo-tver-20261216t150550z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 14:06](checks/2026-12.md#ru-pravo-tver-20261216t140602z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 13:05](checks/2026-12.md#ru-pravo-tver-20261216t130549z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 12:05](checks/2026-12.md#ru-pravo-tver-20261216t120550z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 11:05](checks/2026-12.md#ru-pravo-tver-20261216t110548z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 10:05](checks/2026-12.md#ru-pravo-tver-20261216t100549z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 09:05](checks/2026-12.md#ru-pravo-tver-20261216t090553z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 08:05](checks/2026-12.md#ru-pravo-tver-20261216t080549z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 05:11](checks/2026-12.md#ru-pravo-tver-20261216t051139z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 15:06](checks/2026-12.md#ru-pravo-tver-20261215t150611z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 14:06](checks/2026-12.md#ru-pravo-tver-20261215t140619z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 13:06](checks/2026-12.md#ru-pravo-tver-20261215t130602z) | pravo-tver | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
