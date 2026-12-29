@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:16:57Z",
+ "generated": "2026-12-29T15:12:08Z",
  "latest": {
   "pravo-tver|russia/tver/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-tver-20261226T211105Z",
+   "check_id": "ru-pravo-tver-20261229T150558Z",
    "commits": null,
    "corpus": "russia/tver/acts",
    "error": "RuntimeError: russia-tver-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:11:07Z",
+   "finished": "2026-12-29T15:05:59Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-tver",
-   "started": "2026-12-26T21:11:05Z",
+   "started": "2026-12-29T15:05:58Z",
    "unexplained": 0,
    "verify": null
   }
